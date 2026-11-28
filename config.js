@@ -1,0 +1,1 @@
+const CONFIG = { clientId: '', sheetId: '1K0DT6aNlXvHCcqOBtbX_svG-mqNnRV4owzmIfqno1Ok' };
